@@ -1,0 +1,14 @@
+name: io_hub_sdk_dart
+description: Dart SDK for IO Hub Service.
+version: 0.1.0
+repository: IdentSpace/io_hub_sdk_dart.git
+
+environment:
+  sdk: ^3.10.1
+
+dependencies:
+  http: ^1.6.0
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.6
