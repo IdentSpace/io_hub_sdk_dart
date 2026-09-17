@@ -111,6 +111,17 @@ class IOHubClient {
     return true;
   }
 
+  /// POST single config value
+  Future<void> setConfigValue({
+    required String name,
+    required String value,
+  }) async {
+    final IOHubResponse? response = await requestPOST('/config/set', {
+      'name': name,
+      'value': value,
+    });
+  }
+
   /// GET Device State
   Future<IOHDeviceState?> getDeviceState(IOHDevice device) async {
     print(device.id);
